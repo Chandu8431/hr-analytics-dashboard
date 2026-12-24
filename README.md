@@ -17,15 +17,18 @@ To compare workforce makeup, performance ratings and pay across departments, rol
 
 ### 1. Employee Attrition
 Attrition slicer, headcount by department, gender split and age distribution.
+<img width="903" height="502" alt="Screenshot 2026-12-24 105915" src="https://github.com/user-attachments/assets/825db01f-2781-4e35-bdee-094fef7861f2" />
 
 
 
 ### 2. Employee Performance
 Ratings by department, training hours chart and employee details table.
+<img width="903" height="502" alt="Screenshot 2026-12-24 110542" src="https://github.com/user-attachments/assets/01b14870-3c68-4e98-b6fb-ae7c2fbb88ca" />
 
 
 ### 3. Salary and Compensation
 Salary by department, job role, gender and education level.
+<img width="900" height="503" alt="Screenshot 2026-12-24 110604" src="https://github.com/user-attachments/assets/8cb932e4-e249-4ff8-aa07-1f511267310d" />
 
 
 ## 🔍 Key Insights
